@@ -10,7 +10,9 @@ sua operação.
 Ator Descrição
 Cliente Usuário da máquina de vender bilhetes.
 1.2 Diagrama dos Casos de Uso
+
 1.3 Especificação dos Casos de Uso
+
 1.3.1 CSU01 – Inserir dinheiro
 Identificador CSU01
 Nome Inserir dinheiro
