@@ -64,9 +64,10 @@ Fluxo Principal
 Ações do Ator Ações do Sistema
 1. O Cliente solicita impressão do bilhete
 de transporte.
-2. O Sistema verifica o saldo e emite o/os
+2.O Sistema verifica se a maquina possui troco (caso necessário), se possuir a maquina segue o caso de uso, caso contrario exibe uma mensagem informando o usuario do ocorrido devolvendo a ele o valor inserido.
+3. O Sistema verifica o saldo e emite o/os
 bilhete.
-3. O sistema informa o saldo atual. Caso
+4. O sistema informa o saldo atual. Caso
 de Uso é encerrado.
 Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
 Ações do Ator Ações do Sistema
