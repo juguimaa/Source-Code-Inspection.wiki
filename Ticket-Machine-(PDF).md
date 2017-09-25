@@ -52,7 +52,7 @@ nota de papel-moeda é inválida.
 Identificador CSU02
 Nome Solicitar bilhete
 Atores Cliente
-Sumário Um único bilhete de transporte é impresso.
+Sumário Um (ou mais) bilhete de transporte é impresso.
 Complexidade Fácil
 Regras de Negócio N/D
 Pré-condições N/D
@@ -64,7 +64,7 @@ Fluxo Principal
 Ações do Ator Ações do Sistema
 1. O Cliente solicita impressão do bilhete
 de transporte.
-2. O Sistema verifica o saldo e emite o
+2. O Sistema verifica o saldo e emite o/os
 bilhete.
 3. O sistema informa o saldo atual. Caso
 de Uso é encerrado.
