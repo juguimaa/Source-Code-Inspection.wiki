@@ -48,7 +48,7 @@ papel-moeda, o Sistema informa que a
 nota de papel-moeda é inválida.
 3. O Cliente retira a nota de papel-moeda.
 4. Volta ao passo 6 do Fluxo Principal.
-1.3.2 CSU02 – Solicitar bilhete
+### 1.3.2 CSU02 – Solicitar bilhete
 Identificador CSU02
 Nome Solicitar bilhete
 Atores Cliente
@@ -97,7 +97,7 @@ quantidade do saldo em notas de papelmoeda.
 de Uso é encerrado.
 1.4 Protótipos
 1.4.1 Tela principal
-SSiisstteemmaa ddee EEmmiissssããoo ddee PPaassssaaggeennss Saldo Atual
+Sistema de Emissão de Pasagens Saldo Atual
 R$ 2,00 Valor Inserir Emitir Troco
 2 Projeto Orientado a Objetos
 2.1 Diagrama de Classes Principal
