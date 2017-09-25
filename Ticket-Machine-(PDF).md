@@ -107,7 +107,7 @@ R$ 2,00 Valor Inserir Emitir Troco
 2.5 Diagrama de Seqüência – Solicitar troco
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
-# 3 Inspeção
+### 3 Inspeção
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e
 apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela
 abaixo) e quanto à severidade (baixa/média/alta).
