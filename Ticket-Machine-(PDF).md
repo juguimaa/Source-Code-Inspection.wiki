@@ -1,12 +1,12 @@
 # TICKET MACHINE - INSPEÇÃO
 ## PROF. CALEBE DE PAULA BIANCHINI
 ### DATA DE ENTREGA: ---
-1 Engenharia de Requisitos
+# 1 Engenharia de Requisitos
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem
 um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
-1.1 Catálogo dos Atores
+## 1.1 Catálogo dos Atores
 Ator Descrição
 Cliente Usuário da máquina de vender bilhetes.
 1.2 Diagrama dos Casos de Uso
@@ -105,7 +105,7 @@ R$ 2,00 Valor Inserir Emitir Troco
 2.5 Diagrama de Seqüência – Solicitar troco
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
-3 Inspeção
+# 3 Inspeção
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e
 apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela
 abaixo) e quanto à severidade (baixa/média/alta).
