@@ -93,7 +93,6 @@ restante como troco.
 2. O Sistema verifica o saldo e devolve a
 quantidade do saldo em notas de papelmoeda.
 3. O Sistema zera o valor do saldo.
-3. O sistema informa o saldo atual. Caso
 de Uso é encerrado.
 1.4 Protótipos
 1.4.1 Tela principal
