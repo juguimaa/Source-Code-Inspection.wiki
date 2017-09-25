@@ -13,7 +13,7 @@ Cliente Usuário da máquina de vender bilhetes.
 
 1.3 Especificação dos Casos de Uso
 
-1.3.1 CSU01 – Inserir dinheiro
+### 1.3.1 CSU01 – Inserir dinheiro
 Identificador CSU01
 Nome Inserir dinheiro
 Atores Cliente
